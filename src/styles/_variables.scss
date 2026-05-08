@@ -1,0 +1,27 @@
+// Design Tokens based on Tracy Tutor aesthetic
+
+$color-bg: #f5f2eb;        // Warmer, softer off-white (less glaring)
+$color-text: #1a1a1a;      // Deep charcoal instead of harsh #111
+$color-text-muted: #4a4a4a; // Darker muted grey for readability
+$color-accent: #2c3e50;    // A deeper, more distinguished slate blue-grey accent
+
+// Fonts
+// Need to import these in index.css or via Helmet
+$font-primary: 'Playfair Display', serif; // For Headings
+$font-secondary: 'Inter', sans-serif; // For Body
+
+// Breakpoints
+$bp-mobile: 480px;
+$bp-tablet: 768px;
+$bp-desktop: 1024px;
+$bp-large: 1440px;
+
+// Spacing
+$spacing-xs: 0.5rem;
+$spacing-sm: 1rem;
+$spacing-md: 2rem;
+$spacing-lg: 4rem;
+$spacing-xl: 8rem;
+
+// Transitions
+$transition-smooth: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);

@@ -1,0 +1,90 @@
+@use '../styles/variables.scss' as *;
+
+.interactive-map-section {
+  padding: $spacing-xl 0;
+  max-width: $bp-desktop;
+  margin: 0 auto;
+  border-top: 1px solid rgba($color-accent, 0.1);
+
+  .map-intro {
+    text-align: center;
+    margin-bottom: $spacing-lg;
+    padding: 0 $spacing-md;
+
+    .section-subtitle {
+      font-family: $font-secondary;
+      font-size: 0.95rem;
+      color: $color-text;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      margin-bottom: $spacing-sm;
+    }
+
+    h2 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: $spacing-md;
+    }
+
+    .map-desc {
+      p {
+        font-size: clamp(1.1rem, 2vw, 1.3rem);
+        color: $color-text;
+        font-weight: 400;
+        max-width: 600px;
+        margin: 0 auto;
+        line-height: 1.6;
+      }
+    }
+  }
+
+  .map-wrapper {
+    width: 100%;
+    margin: 0 auto;
+    background-color: transparent;
+
+    .us-map {
+      width: 100%;
+      height: auto;
+      max-height: 600px;
+    }
+
+    .highlighted-state {
+      animation: pulseMap 4s infinite alternate;
+      transform-origin: center;
+    }
+  }
+
+  @keyframes pulseMap {
+    0% {
+      opacity: 0.85;
+    }
+    100% {
+      opacity: 1;
+    }
+  }
+
+  // Tooltip overrides
+  :global(.map-tooltip) {
+    background-color: $color-text !important;
+    color: $color-bg !important;
+    font-family: $font-secondary;
+    padding: $spacing-md !important;
+    max-width: 280px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    border-radius: 4px !important;
+    z-index: 1000;
+    
+    strong {
+      font-family: $font-primary;
+      font-size: 1.1rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      display: block;
+      margin-bottom: $spacing-xs;
+      color: $color-accent;
+    }
+  }
+}

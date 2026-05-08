@@ -1,0 +1,211 @@
+@use '../styles/variables.scss' as *;
+
+.about-page {
+  padding-top: calc($spacing-xl + 80px); // Account for fixed header
+  min-height: 100vh;
+  background-color: $color-bg;
+
+  .about-hero {
+    max-width: $bp-desktop;
+    margin: 0 auto;
+    padding: $spacing-xl $spacing-lg;
+
+    .about-hero-container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: $spacing-xl;
+      align-items: center;
+
+      @media (max-width: $bp-desktop) {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+    }
+
+    .about-hero-text {
+      .section-subtitle {
+        font-family: $font-secondary;
+        font-size: 0.95rem; // Slightly larger for readability
+        color: $color-text; // Darker contrast
+        text-transform: uppercase;
+        letter-spacing: 0.15em;
+        margin-bottom: $spacing-md;
+        font-weight: 500;
+      }
+
+      h1 {
+        font-size: clamp(3rem, 5vw, 4.5rem);
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        line-height: 1.1;
+      }
+    }
+
+    .about-hero-media {
+      width: 100%;
+      height: 600px;
+      overflow: hidden;
+      position: relative; // Removed border radius to match edgy editorial feel
+
+      @media (max-width: $bp-tablet) {
+        height: 400px;
+      }
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center top;
+        transition: transform 1.5s ease;
+
+        &:hover {
+          transform: scale(1.05);
+        }
+      }
+    }
+  }
+
+  .about-content-section {
+    background-color: rgba($color-accent, 0.03);
+    padding: $spacing-xl $spacing-lg;
+
+    .content-container {
+      max-width: $bp-large;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: $spacing-xl;
+
+      @media (max-width: $bp-tablet) {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .bio-block {
+      p {
+        font-size: clamp(1.15rem, 2vw, 1.45rem); // Slightly larger base size
+        line-height: 1.8;
+        color: $color-text;
+        font-weight: 400; // Increased from 300 to 400 for 30+ demographic readability
+        margin-bottom: $spacing-lg;
+        
+        // Simulating the drop cap aesthetic of editorial letters
+        &:first-child::first-letter {
+          font-family: $font-primary;
+          font-size: 3.5rem;
+          color: $color-text;
+          float: left;
+          line-height: 1;
+          padding-right: 8px;
+          margin-top: 4px;
+        }
+      }
+    }
+
+    .bio-extra {
+      display: flex;
+      flex-direction: column;
+      gap: $spacing-lg;
+      border-left: 1px solid rgba($color-accent, 0.2);
+      padding-left: $spacing-lg;
+
+      @media (max-width: $bp-tablet) {
+        border-left: none;
+        border-top: 1px solid rgba($color-accent, 0.2);
+        padding-left: 0;
+        padding-top: $spacing-lg;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+      }
+
+      .stat-card {
+        h3 {
+          font-size: 2.5rem;
+          font-family: $font-primary;
+          color: $color-text; // Increased contrast from muted
+          margin-bottom: $spacing-xs;
+          font-weight: 600; // Bolder for readability
+        }
+
+        p {
+          font-size: 0.95rem; // Slightly larger
+          text-transform: uppercase;
+          letter-spacing: 0.1em;
+          color: $color-text;
+          font-family: $font-secondary;
+          font-weight: 500; // Increased weight
+        }
+      }
+    }
+  }
+
+  .about-extended-section {
+    padding: $spacing-xl $spacing-lg;
+    max-width: $bp-large;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-xl;
+
+    .extended-block {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: $spacing-xl;
+      align-items: center;
+
+      @media (max-width: $bp-desktop) {
+        grid-template-columns: 1fr;
+        gap: $spacing-lg;
+      }
+
+      &.reverse {
+        direction: rtl; // Hack to swap columns on desktop but retain source order
+
+        .extended-text, .extended-media {
+          direction: ltr; // Reset content direction
+        }
+      }
+    }
+
+    .extended-text {
+      padding: 0 $spacing-md;
+
+      @media (max-width: $bp-desktop) {
+        padding: 0;
+      }
+
+      p {
+        font-size: clamp(1.15rem, 2vw, 1.4rem);
+        line-height: 1.8;
+        color: $color-text;
+        font-weight: 400; // Readable weight
+      }
+    }
+
+    .extended-media {
+      width: 100%;
+      height: 600px;
+      overflow: hidden;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+
+      @media (max-width: $bp-tablet) {
+        height: 400px;
+      }
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center top;
+        filter: grayscale(15%); // Slight moody editorial pass
+        transition: $transition-smooth;
+
+        &:hover {
+          filter: grayscale(0%);
+          transform: scale(1.03);
+        }
+      }
+    }
+  }
+}

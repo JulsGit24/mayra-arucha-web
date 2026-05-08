@@ -1,0 +1,152 @@
+{
+  "translation": {
+    "nav": {
+      "home": "Home",
+      "about": "About",
+      "portfolio": "Services",
+      "medicare": "Medicare",
+      "contact": "Contact",
+      "book_consultation": "Book a Consultation"
+    },
+    "hero": {
+      "title": "VA Insurance LLC",
+      "subtitle": "Making Health Insurance Simple in VA, MD, and DC. Expert Guidance Built on 20 Years of Experience.",
+      "cta": "Explore Services"
+    },
+    "home": {
+      "about": {
+        "title": "Meet Mayra",
+        "subtitle": "Over a Decade of Excellence",
+        "description": "With over 10 years of experience in the independent insurance sector, Mayra Arucha has built a reputation for trust, clarity, and personalized care. Specializing in tailored coverage solutions, she operates with the highest standards to protect what matters most to you."
+      },
+      "brands": {
+        "title": "We Work With"
+      },
+      "services": {
+        "title": "Our Expertise",
+        "subtitle": "We do more than just enroll you in a plan—we make sure you understand exactly how to use your benefits.",
+        "items": {
+          "life": {
+            "title": "Life Insurance (Soon)",
+            "desc": "Secure your family's future with flexible term and whole life policies."
+          },
+          "health": {
+            "title": "Health & Medical",
+            "desc": "Comprehensive coverage options to keep you and your loved ones healthy."
+          },
+          "business": {
+            "title": "Commercial Insurance (Soon)",
+            "desc": "Tailored liability and property protection for your growing enterprise."
+          }
+        }
+      },
+      "testimonials": {
+        "title": "Client Experiences",
+        "subtitle": "Trusted by the Best",
+        "items": [
+          {
+            "quote": "Mayra transformed how we view our family's security. Her attention to detail and ability to simplify complex policies gave us incredible peace of mind.",
+            "author": "Sarah & David M.",
+            "role": "Private Clients"
+          },
+          {
+            "quote": "As our business scaled, our liability needs became exponentially more complicated. Mayra stepped in and built a bulletproof safety net that let us focus on growth.",
+            "author": "James L.",
+            "role": "Tech CEO"
+          },
+          {
+            "quote": "I've worked with many brokers, but none possess Mayra's fierce negotiation skills or her genuine commitment to her clients' well-being.",
+            "author": "Elena R.",
+            "role": "Real Estate Developer"
+          }
+        ]
+      }
+    },
+    "about": {
+      "title": "About VA Insurance LLC",
+      "subtitle": "Clear, Compassionate Guidance",
+      "content": "Hi, I'm Mayra Arucha. I've spent over 20 years helping individuals and families in the Richmond, Virginia area navigate the often confusing world of health insurance. After seeing firsthand how overwhelming the process can be, I founded VA Insurance LLC a few years ago. While the company is new as an independent brokerage, it’s built on more than two decades of experience.",
+      "content2": "I started VA Insurance LLC with a clear mission: to do more than just help people enroll in health plans—I wanted to make sure they actually understand their benefits and how to use them effectively. My goal is to make it simple, clear, and accessible, walking each client step by step.",
+      "content3": "I am committed to guiding every client with patience, clarity, and compassion—so that they feel empowered rather than overwhelmed. You don't have to figure it out alone. I'm here to support you every step of the way.",
+      "stats": {
+        "years": "Years of Experience",
+        "clients": "Clients Protected",
+        "support": "Around the Clock Support"
+      }
+    },
+    "services": {
+      "title": "Our Services",
+      "subtitle": "Comprehensive insurance solutions tailored to your needs.",
+      "map": {
+        "title": "Where We Operate",
+        "subtitle": "Our Reach",
+        "desc": "Proudly serving clients across Virginia, Maryland, and the District of Columbia with localized, expert knowledge.",
+        "states": {
+          "Virginia": {
+            "title": "Virginia Operations",
+            "desc": "Providing premium commercial and private client safety nets across VA."
+          },
+          "Maryland": {
+            "title": "Maryland Operations",
+            "desc": "Comprehensive personal and business liability solutions throughout MD."
+          },
+          "District of Columbia": {
+            "title": "D.C. Operations",
+            "desc": "Specialized high-net-worth portfolio management in the nation's capital."
+          }
+        }
+      }
+    },
+    "medicare": {
+      "title": "What is Medicare?",
+      "subtitle": "Understanding Your Coverage",
+      "intro": "Medicare is a federal health insurance program primarily for people aged 65 and older, certain younger people with disabilities, and people with End-Stage Renal Disease.",
+      "parts_title": "Medicare Parts",
+      "part_a": "Part A (Hospital Insurance): Helps cover inpatient care in hospitals, skilled nursing facilities, hospice services, and certain home health care. Most people don’t pay a premium for Part A.",
+      "part_b": "Part B (Medical Insurance): Helps cover doctors' services, outpatient care, and certain medical services not included in Part A. Most people pay a monthly premium.",
+      "part_c": "Part C (Medicare Advantage): Offered by private insurers approved by Medicare. Combines Part A, Part B, and usually Part D into one plan.",
+      "part_d": "Part D (Prescription Drug Coverage): Covers prescription medications. Available through private insurance plans, separate from Original Medicare.",
+      "enrollment_title": "Enrollment Periods",
+      "enrollment_desc": "Initial Enrollment starts 3 months before you turn 65 and ends 3 months after your birthday month. General Enrollment is Jan 1 - Mar 31. Missing enrollment can lead to late penalties.",
+      "supplement_title": "Medicare Supplement (Medigap)",
+      "supplement_desc": "Medigap insurance, sold by private companies, can help pay some of the health care costs that Original Medicare doesn't cover, like co-payments, coinsurance, and deductibles.",
+      "disclaimer": "Information obtained from www.medicare.gov\nBy contacting the phone number on this website you will be directed to a licensed agent."
+    },
+    "contact": {
+      "title": "Get In Touch",
+      "subtitle": "Ready to discuss your coverage options? Stop by our office or drop us a line.",
+      "info_title": "Contact Information",
+      "phone": "(804) 886-2199",
+      "email": "contact@mayraarucha.com",
+      "address": "PO BOX 70123 <br/> Henrico VA 23228",
+      "form": {
+        "name_label": "Name",
+        "email_label": "Email",
+        "phone_label": "Phone Number",
+        "message_label": "How can we help you?",
+        "submit": "Send Message"
+      },
+      "popup": {
+        "success_title": "Thank you, {{name}}!",
+        "success_msg": "Your message has been sent successfully. We will contact you soon.",
+        "error_title": "Oops! Something went wrong.",
+        "error_msg": "Please review your information and try again, or call us directly at {{phone}}.",
+        "close": "Close"
+      }
+    },
+    "footer": {
+      "disclaimer": "We do not offer every plan available in your area. Currently, we represent seven (7) organizations that offer a variety of products in your area. For information on all of your options, please visit Medicare.gov, call 1‑800‑MEDICARE, or contact your local State Health Insurance Program (SHIP)."
+    },
+    "chatbot": {
+      "click_me": "Click me!",
+      "title": "VA Insurance AI",
+      "online": "Online",
+      "placeholder": "Type your question...",
+      "greeting": "Hello! I am your VA Insurance AI Assistant. \n\nHow can I help you today with Medicare, specific coverages, or scheduling an appointment?",
+      "fallback": "I'm sorry, I didn't quite catch that. Could you ask me about Medicare, specific coverages, or scheduling an appointment?",
+      "medicare": "Medicare is federal health insurance for people 65 or older. We can help you understand Part A, B, C, and D, and find the perfect supplemental plan to avoid out-of-pocket costs.",
+      "insurance": "We offer a variety of insurance coverages including Health, Life, and Supplemental plans tailored to your specific needs. Are you looking for individual or family coverage?",
+      "appointment": "I'd be happy to help you schedule an appointment! \n\nPlease call us directly at (804) 886-2199 or email us at contact@mayraarucha.com to confirm a time with Mayra."
+    }
+  }
+}

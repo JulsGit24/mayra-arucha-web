@@ -1,0 +1,140 @@
+@use '../styles/variables.scss' as *;
+
+.footer {
+  background-color: transparent;
+  color: $color-text;
+  padding: $spacing-xl $spacing-lg $spacing-md;
+  border-top: 1px solid rgba($color-accent, 0.1);
+
+  .footer-content {
+    max-width: $bp-large;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: $spacing-lg;
+  }
+
+  .footer-brand {
+    max-width: 300px;
+    
+    .logo {
+      display: block;
+      font-family: $font-primary;
+      font-size: 1.5rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: $spacing-xs;
+    }
+
+    .subtitle {
+      color: $color-text; // Better contrast
+      font-size: 0.95rem; // Slightly larger
+    }
+  }
+
+  .footer-links {
+    display: flex;
+    gap: $spacing-xl;
+    
+    .link-group {
+      h4 {
+        font-family: $font-primary;
+        font-size: 1.1rem;
+        margin-bottom: $spacing-sm;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+      }
+
+      ul {
+        display: flex;
+        flex-direction: column;
+        gap: $spacing-xs;
+
+        li, a {
+          color: $color-text; // Better contrast
+          font-weight: 400; // Increased weight
+          font-size: 0.95rem; // Slightly larger
+          transition: color 0.3s ease;
+
+          &:hover {
+            color: $color-text-muted; // Inverse hover
+          }
+        }
+      }
+
+      .social-icons {
+        display: flex;
+        gap: $spacing-sm;
+
+        a {
+          color: $color-text;
+          transition: color 0.3s ease, transform 0.3s ease;
+
+          &:hover {
+            color: $color-text-muted;
+            transform: translateY(-2px);
+          }
+        }
+      }
+    }
+  }
+
+  .footer-trust {
+    width: 100%;
+    margin: $spacing-xl auto 0;
+    text-align: center;
+    border-top: 1px solid rgba($color-accent, 0.1);
+    padding-top: $spacing-xl;
+    padding-bottom: $spacing-xs;
+
+    .experience-badge {
+      font-weight: 600;
+      color: $color-text;
+      font-size: 1.1rem;
+      margin-bottom: $spacing-xs;
+    }
+    .license-info, .carrier-logos-text {
+      color: $color-text-muted;
+      font-size: 0.85rem;
+      margin-bottom: $spacing-xs;
+    }
+    .carrier-logos-text span {
+      font-weight: 600;
+    }
+  }
+
+  .footer-disclaimer {
+    max-width: 800px;
+    margin: $spacing-xl auto 0;
+    padding-top: $spacing-md;
+    border-top: 1px solid rgba($color-accent, 0.1);
+    text-align: center;
+    color: $color-text-muted;
+    font-size: 0.75rem;
+    line-height: 1.6;
+  }
+
+  .footer-bottom {
+    max-width: $bp-large;
+    margin: $spacing-md auto 0;
+    text-align: center;
+    color: $color-text-muted;
+    font-size: 0.8rem;
+  }
+
+  @media (max-width: $bp-tablet) {
+    padding: $spacing-lg $spacing-sm $spacing-md;
+    
+    .footer-content {
+      flex-direction: column;
+      gap: $spacing-md;
+    }
+
+    .footer-links {
+      flex-direction: column;
+      gap: $spacing-sm;
+    }
+  }
+}

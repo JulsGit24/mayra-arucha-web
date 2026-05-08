@@ -1,0 +1,79 @@
+@use '../styles/variables.scss' as *;
+
+.language-selector-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba($color-bg, 0.3);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  z-index: 99999; // Ensure it covers everything
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 1;
+  transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+  
+  &.closing {
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .language-selector-modal {
+    text-align: center;
+    background-color: rgba($color-bg, 0.65); // More transparent to see the background
+    backdrop-filter: blur(12px); // Add glassmorphism to the card itself
+    -webkit-backdrop-filter: blur(12px);
+    border-radius: 16px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    padding: $spacing-xl $spacing-lg;
+    max-width: 600px;
+    width: 90%;
+    
+    h2 {
+      font-family: $font-primary;
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      color: $color-text;
+      margin-bottom: $spacing-md;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    p {
+      font-family: $font-secondary;
+      font-size: clamp(1rem, 2vw, 1.25rem);
+      color: $color-text; // Stronger text color
+      font-weight: 600; // Bolder text for better readability
+      margin-bottom: $spacing-lg;
+      line-height: 1.6;
+    }
+
+    .language-options {
+      display: flex;
+      gap: $spacing-md;
+      justify-content: center;
+      flex-wrap: wrap;
+
+      .btn-primary {
+        padding: $spacing-sm $spacing-lg;
+        background-color: transparent;
+        border: 1px solid $color-text;
+        color: $color-text;
+        font-family: $font-secondary;
+        font-size: 1rem;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        min-width: 160px;
+
+        &:hover {
+          background-color: $color-text; // dark accent for hover
+          color: $color-bg;
+        }
+      }
+    }
+  }
+}

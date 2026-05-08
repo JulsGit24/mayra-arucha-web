@@ -1,0 +1,255 @@
+@use '../styles/variables.scss' as *;
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 100;
+  transition: $transition-smooth;
+  padding: $spacing-md $spacing-lg;
+  background-color: transparent;
+
+  &.scrolled {
+    background-color: rgba($color-bg, 0.95);
+    backdrop-filter: blur(10px);
+    padding: $spacing-sm $spacing-lg;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+  }
+
+  .header-container {
+    max-width: $bp-large;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .logo {
+    font-family: $font-primary;
+    font-size: 1.5rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: $color-bg; // Initial light color
+    transition: color 0.3s ease;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: $spacing-md;
+    align-items: center;
+
+    a {
+      font-size: 0.95rem; // Slightly larger for readability
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-weight: 500; // Increased weight for 30+ readability
+      position: relative;
+      color: $color-bg; // Initial light color (hero)
+      transition: color 0.3s ease;
+
+      &::after {
+        content: '';
+        position: absolute;
+        bottom: -4px;
+        left: 0;
+        width: 100%;
+        height: 1px;
+        background-color: $color-bg; // Light underline
+        transform: scaleX(0);
+        transform-origin: right;
+        transition: transform 0.4s ease, background-color 0.3s ease;
+      }
+
+      &:hover, &.active {
+        &::after {
+          transform: scaleX(1);
+          transform-origin: left;
+        }
+      }
+    }
+
+    .lang-switcher {
+      font-size: 0.85rem;
+      padding: 0.25rem 0.75rem;
+      border: 1px solid $color-bg;
+      color: $color-bg;
+      border-radius: 20px;
+      margin-left: $spacing-sm;
+      transition: all 0.3s ease;
+
+      &:hover {
+        background-color: $color-bg;
+        color: $color-text;
+      }
+    }
+
+    .header-cta-btn {
+      margin-left: $spacing-md;
+      padding: 0.5rem 1.2rem;
+      border-radius: 4px;
+      border: 1px solid $color-bg;
+      color: $color-bg !important;
+      font-size: 0.85rem;
+      letter-spacing: 0.05em;
+      transition: all 0.3s ease;
+
+      &::after {
+        display: none; // remove underline effect
+      }
+
+      &:hover {
+        background-color: $color-bg;
+        color: $color-text !important;
+      }
+    }
+  }
+
+
+
+  // Scrolled State Colors
+  &.scrolled {
+    .logo, .nav-links a {
+      color: $color-text;
+    }
+    
+    .nav-links a::after {
+      background-color: $color-text;
+    }
+
+    .nav-links .lang-switcher {
+      border-color: $color-text;
+      color: $color-text;
+      
+      &:hover {
+        background-color: $color-text;
+        color: $color-bg;
+      }
+    }
+    
+    .header-cta-btn {
+      border-color: $color-text;
+      color: $color-text !important;
+      
+      &:hover {
+        background-color: $color-text;
+        color: $color-bg !important;
+      }
+    }
+
+    .mobile-menu-btn {
+      color: $color-text;
+    }
+  }
+
+  // Internal Page State (Light background, dark text initially)
+  &.internal-page:not(.scrolled) {
+    .logo, .nav-links a {
+      color: $color-text;
+    }
+    
+    .nav-links a::after {
+      background-color: $color-text;
+    }
+
+    .nav-links .lang-switcher {
+      border-color: $color-text;
+      color: $color-text;
+      
+      &:hover {
+        background-color: $color-text;
+        color: $color-bg;
+      }
+    }
+    
+    .header-cta-btn {
+      border-color: $color-text;
+      color: $color-text !important;
+      
+      &:hover {
+        background-color: $color-text;
+        color: $color-bg !important;
+      }
+    }
+
+    .mobile-menu-btn {
+      color: $color-text;
+    }
+  }
+
+  .mobile-menu-btn {
+    display: none;
+    background: transparent;
+    border: none;
+    color: $color-bg;
+    cursor: pointer;
+    transition: color 0.3s ease;
+
+    &.menu-open {
+      color: $color-text !important;
+    }
+  }
+
+  @media (max-width: $bp-tablet) {
+    padding: $spacing-sm;
+    
+    .mobile-menu-btn {
+      display: block;
+      z-index: 101;
+    }
+
+    .nav-links {
+      position: fixed;
+      top: 0;
+      right: -100%;
+      width: 100%;
+      height: 100vh;
+      background-color: $color-bg;
+      flex-direction: column;
+      justify-content: center;
+      transition: right 0.6s cubic-bezier(0.77, 0, 0.175, 1);
+      
+      &.open {
+        right: 0;
+      }
+
+      a {
+        font-size: 1.5rem;
+        font-family: $font-primary;
+        color: $color-text !important;
+      }
+
+      .lang-switcher {
+        margin-top: $spacing-md;
+        font-size: 1rem;
+        padding: 0.5rem 1.5rem;
+        color: $color-text !important;
+        border-color: $color-text !important;
+      }
+
+      .header-cta-btn {
+        margin-top: $spacing-lg;
+        padding: 12px 24px;
+        background-color: $color-accent;
+        color: #fff !important;
+        border-radius: 30px;
+        font-family: $font-secondary;
+        font-weight: 500;
+        text-transform: uppercase;
+        border: none;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        text-align: center;
+        text-decoration: none;
+        transition: transform 0.3s ease;
+        width: 80%;
+        max-width: 300px;
+        align-self: center;
+
+        &:active {
+          transform: scale(0.95);
+        }
+      }
+    }
+  }
+}

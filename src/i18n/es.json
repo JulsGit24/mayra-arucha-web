@@ -1,0 +1,152 @@
+{
+  "translation": {
+    "nav": {
+      "home": "Inicio",
+      "about": "Nosotros",
+      "portfolio": "Servicios",
+      "medicare": "Medicare",
+      "contact": "Contacto",
+      "book_consultation": "Agenda una Consulta"
+    },
+    "hero": {
+      "title": "VA Insurance LLC",
+      "subtitle": "Haciendo el Seguro de Salud Simple en VA, MD y DC. Orientación Experta Respaldada por 20 Años de Experiencia.",
+      "cta": "Explorar Servicios"
+    },
+    "home": {
+      "about": {
+        "title": "Conoce a Mayra",
+        "subtitle": "Más de una Década de Excelencia",
+        "description": "Con más de 10 años de experiencia en el sector de seguros independientes, Mayra Arucha ha construido una reputación basada en la confianza, la claridad y la atención personalizada. Especializada en soluciones de cobertura a medida, opera con los más altos estándares para proteger lo que más le importa."
+      },
+      "brands": {
+        "title": "Trabajamos Con"
+      },
+      "services": {
+        "title": "Nuestra Experiencia",
+        "subtitle": "Hacemos más que solo inscribirlo en un plan: nos aseguramos de que entienda exactamente cómo usar sus beneficios.",
+        "items": {
+          "life": {
+            "title": "Seguros de Vida (Próximamente)",
+            "desc": "Asegure el futuro de su familia con pólizas flexibles a término y de vida entera."
+          },
+          "health": {
+            "title": "Salud y Médicos",
+            "desc": "Opciones de cobertura integral para mantener sanos a usted y a sus seres queridos."
+          },
+          "business": {
+            "title": "Seguros Comerciales (Próximamente)",
+            "desc": "Protección de responsabilidad civil y propiedad adaptada a su empresa en crecimiento."
+          }
+        }
+      },
+      "testimonials": {
+        "title": "Experiencias de Clientes",
+        "subtitle": "Nuestra Mejor Referencia",
+        "items": [
+          {
+            "quote": "Mayra transformó cómo vemos la seguridad de nuestra familia. Su atención al detalle y capacidad para simplificar pólizas complejas nos dio una tranquilidad increíble.",
+            "author": "Sarah y David M.",
+            "role": "Clientes Privados"
+          },
+          {
+            "quote": "A medida que nuestro negocio escalaba, nuestras necesidades de responsabilidad civil se volvieron exponencialmente más complicadas. Mayra intervino y construyó una red de seguridad blindada que nos permitió enfocarnos en el crecimiento.",
+            "author": "James L.",
+            "role": "CEO de Tecnología"
+          },
+          {
+            "quote": "He trabajado con muchos corredores, pero ninguno posee las feroces habilidades de negociación de Mayra ni su compromiso genuino con el bienestar de sus clientes.",
+            "author": "Elena R.",
+            "role": "Desarrolladora Inmobiliaria"
+          }
+        ]
+      }
+    },
+    "about": {
+      "title": "Acerca de VA Insurance LLC",
+      "subtitle": "Orientación Clara y Compasiva",
+      "content": "Hola, soy Mayra Arucha. He pasado más de 20 años ayudando a personas y familias en el área de Richmond, Virginia, a navegar por el a menudo confuso mundo del seguro médico. Al ver de primera mano lo abrumador que puede ser el proceso, fundé VA Insurance LLC hace unos años. Aunque la empresa es nueva como correduría independiente, se basa en más de dos décadas de experiencia.",
+      "content2": "Comencé VA Insurance LLC con una misión clara: hacer más que solo ayudar a las personas a inscribirse en planes de salud; quería asegurarme de que realmente entiendan sus beneficios y cómo usarlos de manera efectiva. Mi objetivo es hacerlo simple, claro y accesible, guiando a cada cliente paso a paso.",
+      "content3": "Estoy comprometida a guiar a cada cliente con paciencia, claridad y compasión, para que se sientan empoderados en lugar de abrumados. No tiene que resolverlo solo. Estoy aquí para apoyarlo en cada paso del camino.",
+      "stats": {
+        "years": "Años de Experiencia",
+        "clients": "Clientes Protegidos",
+        "support": "Soporte Continuo"
+      }
+    },
+    "services": {
+      "title": "Nuestros Servicios",
+      "subtitle": "Soluciones integrales de seguros adaptadas a sus necesidades.",
+      "map": {
+        "title": "Dónde Operamos",
+        "subtitle": "Nuestro Alcance",
+        "desc": "Sirviendo con orgullo a clientes en Virginia, Maryland y el Distrito de Columbia con conocimiento experto y localizado.",
+        "states": {
+          "Virginia": {
+            "title": "Operaciones en Virginia",
+            "desc": "Proporcionando redes de seguridad premium para clientes comerciales y privados en todo VA."
+          },
+          "Maryland": {
+            "title": "Operaciones en Maryland",
+            "desc": "Soluciones integrales de responsabilidad civil y personal en todo MD."
+          },
+          "District of Columbia": {
+            "title": "Operaciones en D.C.",
+            "desc": "Gestión especializada de carteras de alto patrimonio en la capital de la nación."
+          }
+        }
+      }
+    },
+    "medicare": {
+      "title": "¿Qué es Medicare?",
+      "subtitle": "Entendiendo su Cobertura",
+      "intro": "Medicare es un programa federal de seguro médico principalmente para personas de 65 años o más, ciertas personas más jóvenes con discapacidades y personas con enfermedad renal en etapa terminal.",
+      "parts_title": "Partes de Medicare",
+      "part_a": "Parte A (Seguro de Hospital): Ayuda a cubrir la atención hospitalaria para pacientes hospitalizados, centros de enfermería especializada, servicios de hospicio y cierta atención médica en el hogar.",
+      "part_b": "Parte B (Seguro Médico): Ayuda a cubrir los servicios de médicos, atención ambulatoria y ciertos servicios médicos no incluidos en la Parte A.",
+      "part_c": "Parte C (Medicare Advantage): Ofrecido por aseguradoras privadas aprobadas por Medicare. Combina la Parte A, la Parte B y generalmente la Parte D en un solo plan.",
+      "part_d": "Parte D (Cobertura de Medicamentos Recetados): Cubre medicamentos recetados. Disponible a través de planes de seguros privados.",
+      "enrollment_title": "Períodos de Inscripción",
+      "enrollment_desc": "La Inscripción Inicial comienza 3 meses antes de cumplir 65 años. La Inscripción General es del 1 de enero al 31 de marzo. Faltar a la inscripción puede resultar en multas por inscripción tardía.",
+      "supplement_title": "Suplemento de Medicare (Medigap)",
+      "supplement_desc": "El seguro Medigap, vendido por compañías privadas, puede ayudar a pagar algunos de los costos de atención médica que Original Medicare no cubre, como copagos, coseguros y deducibles.",
+      "disclaimer": "Información obtenida de www.medicare.gov\nAl comunicarse al número de teléfono en este sitio web, será dirigido a un agente con licencia."
+    },
+    "contact": {
+      "title": "Ponte en Contacto",
+      "subtitle": "¿Listo para discutir sus opciones de cobertura? Pase por nuestra oficina o escríbanos.",
+      "info_title": "Información de Contacto",
+      "phone": "(804) 886-2199",
+      "email": "contact@mayraarucha.com",
+      "address": "PO BOX 70123 <br/> Henrico VA 23228",
+      "form": {
+        "name_label": "Nombre",
+        "email_label": "Correo Electrónico",
+        "phone_label": "Número de Teléfono",
+        "message_label": "¿Cómo podemos ayudarle?",
+        "submit": "Enviar Mensaje"
+      },
+      "popup": {
+        "success_title": "¡Gracias, {{name}}!",
+        "success_msg": "Su mensaje ha sido enviado exitosamente. Nos pondremos en contacto pronto.",
+        "error_title": "¡Ups! Algo salió mal.",
+        "error_msg": "Por favor revise su información e intente nuevamente, o llámenos directamente al {{phone}}.",
+        "close": "Cerrar"
+      }
+    },
+    "footer": {
+      "disclaimer": "No ofrecemos todos los planes disponibles en su área. Actualmente, representamos a siete (7) organizaciones que ofrecen una variedad de productos en su área. Para obtener información sobre todas sus opciones, visite Medicare.gov, llame al 1‑800‑MEDICARE o comuníquese con su Programa Estatal de Seguro Médico (SHIP) local."
+    },
+    "chatbot": {
+      "click_me": "¡Haz clic!",
+      "title": "VA Insurance AI",
+      "online": "En línea",
+      "placeholder": "Escribe tu pregunta...",
+      "greeting": "¡Hola! Soy tu asistente de VA Insurance AI. \n\n¿Cómo puedo ayudarte hoy con Medicare, coberturas específicas o para programar una cita?",
+      "fallback": "Lo siento, no entendí completamente. ¿Podrías preguntarme sobre Medicare, coberturas específicas o sobre cómo programar una cita?",
+      "medicare": "Medicare es un seguro de salud federal para personas mayores de 65 años. Podemos ayudarte a entender las partes A, B, C y D, y a encontrar el plan suplementario perfecto para evitar gastos de bolsillo.",
+      "insurance": "Ofrecemos una variedad de coberturas de seguros que incluyen Salud, Vida y planes Suplementarios adaptados a tus necesidades. ¿Buscas cobertura individual o familiar?",
+      "appointment": "¡Estaré encantado de ayudarte a programar una cita! \n\nLlámanos directamente al (804) 886-2199 o envíanos un correo a contact@mayraarucha.com para confirmar una hora con Mayra."
+    }
+  }
+}

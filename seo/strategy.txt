@@ -1,0 +1,59 @@
+SEO & Content Strategy Brief: VA INSURANCE LLC
+1. Core Brand Positioning
+
+Target Market: Individuals and families in the Richmond, Virginia area, expanding across the wider Virginia, Maryland, and Washington D.C. (DMV) region.
+
+Unique Value Proposition (UVP): Over 20 years of industry experience dedicated to making health insurance simple, clear, and accessible. We go beyond enrollment to provide step-by-step education, ensuring clients truly understand and maximize their benefits.
+
+Tone: Empathetic, Educational, Trustworthy, and Accessible.
+
+2. Keyword Map (Metadata & Headers)
+Please integrate these keywords into the site’s H1s, H2s, and Meta Descriptions.
+
+Primary Page Title: Making Health Insurance Simple in VA, MD, & DC | VA Insurance LLC
+
+Secondary Keywords: * Health insurance broker Richmond VA
+
+Independent health insurance agent Maryland
+
+Family health insurance plans DC
+
+ACA/Obamacare enrollment help DMV
+
+3. On-Page SEO Requirements
+
+H1 (The Hook): "Making Health Insurance Simple in VA, MD, and DC. Expert Guidance Built on 20 Years of Experience."
+
+H2 (The "Value" Pillar): "We do more than just enroll you in a plan—we make sure you understand exactly how to use your benefits."
+
+Service Descriptions: Focus on phrases like “step-by-step plan selection,” “translating complex insurance jargon,” “maximizing your health coverage,” and “tailored individual and family health plans.”
+
+4. Technical SEO (Designer Checklist)
+
+Image Compression: All portfolio images must be uploaded in WebP format. No file should exceed 500kb to ensure lightning-fast mobile loading.
+
+Mobile-First UX: The "Book a Consultation" or "Get Covered" button must be "sticky" or immediately visible on mobile devices.
+
+Local Schema: Please embed LocalBusiness Schema in the footer including:
+
+Business Name: VA Insurance LLC
+
+Location: Richmond, Virginia
+
+Service Area: Virginia, Maryland, and Washington D.C.
+
+5. Conversion & Analytics Setup
+
+Google Analytics 4 (GA4): Ensure the tracking tag is installed on all pages.
+
+Conversion Tracking: Set up an event for "Consultation Form Submissions" and "Phone Link Clicks".
+
+Google Search Console: Verify the site and submit the .xml sitemap once the new structure is live.
+
+6. Trust & Credibility
+
+Prominently display a badge or text highlighting "20+ Years of Industry Experience".
+
+Include standard text noting: "Licensed in Virginia, Maryland, and the District of Columbia" alongside any specific license numbers required by state regulations.
+
+Display the logos of the major health insurance carriers you work with (e.g., Anthem, CareFirst, Kaiser Permanente, etc.) near the footer or contact form to instantly establish authority.

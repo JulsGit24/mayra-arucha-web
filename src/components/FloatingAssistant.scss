@@ -1,0 +1,300 @@
+@use '../styles/variables.scss' as *;
+
+.floating-assistant-btn {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  z-index: 9990;
+  cursor: pointer;
+  animation: float 4s ease-in-out infinite;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+
+  &.hidden {
+    opacity: 0;
+    pointer-events: none;
+    transform: scale(0.8);
+  }
+
+  &:hover {
+    transform: scale(1.05);
+    animation-play-state: paused;
+  }
+
+  .click-me-label {
+    position: absolute;
+    top: -30px;
+    right: 50%;
+    transform: translateX(50%);
+    background-color: $color-text;
+    color: #ffffff;
+    padding: 4px 12px;
+    border-radius: 16px;
+    font-family: $font-secondary;
+    font-size: 0.75rem;
+    font-weight: 600;
+    pointer-events: none;
+    white-space: nowrap;
+    animation: bounceLabel 2s ease-in-out infinite;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+
+    &::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 0;
+      height: 0;
+      border-left: 5px solid transparent;
+      border-right: 5px solid transparent;
+      border-top: 5px solid $color-text;
+    }
+  }
+
+  .icon-wrapper {
+    width: 65px;
+    height: 65px;
+    background-color: $color-bg;
+    border: 3px solid rgba($color-text, 0.1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 24px rgba($color-accent, 0.3);
+    overflow: hidden;
+    
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+  100% { transform: translateY(0); }
+}
+
+@keyframes bounceLabel {
+  0%, 100% { transform: translate(50%, 0); }
+  50% { transform: translate(50%, -5px); }
+}
+
+.chat-panel-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(#000, 0.4);
+  z-index: 9995;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.4s ease;
+
+  &.open {
+    opacity: 1;
+    pointer-events: auto;
+  }
+}
+
+.chat-panel {
+  position: fixed;
+  top: 0;
+  right: -450px;
+  width: 400px;
+  max-width: 100vw;
+  height: 100vh;
+  background-color: #ffffff;
+  z-index: 9999;
+  box-shadow: -5px 0 30px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column;
+  transition: right 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+
+  &.open {
+    right: 0;
+  }
+
+  .chat-header {
+    padding: $spacing-md;
+    background-color: #ffffff;
+    color: $color-text;
+    border-bottom: 1px solid rgba($color-text, 0.05);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    .header-info {
+      display: flex;
+      align-items: center;
+      gap: $spacing-sm;
+
+      .avatar {
+        width: 42px;
+        height: 42px;
+        border-radius: 50%;
+        background-color: $color-bg;
+        border: 2px solid rgba($color-text, 0.1);
+      }
+
+      h3 {
+        font-family: $font-secondary;
+        font-size: 1.15rem;
+        margin: 0;
+        font-weight: 600;
+        letter-spacing: 0.02em;
+        color: $color-text;
+      }
+
+      .status {
+        font-size: 0.8rem;
+        color: $color-text-muted;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+
+        &::before {
+          content: '';
+          display: block;
+          width: 8px;
+          height: 8px;
+          border-radius: 50%;
+          background-color: #2ecc71;
+        }
+      }
+    }
+
+    .close-btn {
+      background: transparent;
+      border: none;
+      color: $color-text;
+      cursor: pointer;
+      padding: 0;
+      opacity: 0.8;
+      transition: opacity 0.2s;
+
+      &:hover { opacity: 1; }
+    }
+  }
+
+  .chat-messages {
+    flex: 1;
+    padding: $spacing-md;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-sm;
+    background-color: #ffffff;
+
+    .message {
+      display: flex;
+      width: 100%;
+      
+      &.user {
+        justify-content: flex-end;
+        .bubble {
+          background-color: rgba($color-accent, 0.03); // Specific highlight requested
+          color: $color-text;
+          border-radius: 16px 16px 0 16px;
+          border: 1px solid rgba($color-text, 0.05);
+        }
+      }
+
+      &.ai {
+        justify-content: flex-start;
+        .bubble {
+          background-color: #ffffff;
+          color: $color-text-muted;
+          border-radius: 16px 16px 16px 0;
+          box-shadow: 0 2px 10px rgba(0,0,0,0.02);
+          border: 1px solid rgba($color-text, 0.05);
+        }
+      }
+
+      .bubble {
+        max-width: 85%;
+        padding: 12px 16px;
+        font-family: $font-secondary;
+        font-size: 0.95rem;
+        line-height: 1.5;
+
+        .chat-action-link {
+          margin-top: 12px;
+          display: flex;
+          align-items: center;
+
+          a {
+            display: inline-flex;
+            align-items: center;
+            padding: 8px 16px;
+            background-color: $color-text;
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            transition: all 0.2s ease;
+
+            &:hover {
+              transform: translateY(-2px);
+              box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+              background-color: lighten($color-text, 10%);
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .chat-input-area {
+    padding: $spacing-md;
+    background-color: #ffffff;
+    border-top: 1px solid rgba($color-text, 0.05);
+    display: flex;
+    gap: $spacing-sm;
+
+    input {
+      flex: 1;
+      padding: 12px 16px;
+      border: 1px solid rgba($color-text, 0.1);
+      border-radius: 24px;
+      font-family: $font-secondary;
+      font-size: 0.95rem;
+      background-color: rgba($color-accent, 0.03); // Highlight
+      color: $color-text;
+      outline: none;
+      transition: border-color 0.2s, background-color 0.2s;
+
+      &:focus {
+        border-color: rgba($color-text, 0.2);
+        background-color: #ffffff;
+      }
+    }
+
+    button {
+      background-color: $color-text;
+      color: #ffffff;
+      border: none;
+      width: 45px;
+      height: 45px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: opacity 0.2s, transform 0.2s;
+
+      &:disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+      }
+
+      &:not(:disabled):hover {
+        transform: scale(1.05);
+      }
+    }
+  }
+}
